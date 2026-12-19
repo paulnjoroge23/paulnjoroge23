@@ -2,7 +2,7 @@
 
 **Backend Software Engineer · Second-Year Student @ Kirinyaga University (Nairobi, Kenya)**
 
- [GitHub](https://github.com/paulnjoroge23) · [LinkedIn](https://linkedin.com/in/paul-njoroge-736981451) · [Email](paulnjoroge@duck.com)
+ [GitHub](https://github.com/paulnjoroge23) · [LinkedIn](https://linkedin.com/in/paul-njoroge-736981451) · [Email](mailto:paulnjoroge@duck.com)
 
 ---
 
