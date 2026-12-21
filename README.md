@@ -9,7 +9,7 @@
 ### What I Build With
 
 - **Languages:** Go,Python,SQL, Bash
-- **Backend & Systems:** Django
+- **Backend & Systems:** Django,websockets,webhooks,AI
 - **Data & Infrastructure:** SQLite, MySQL, Docker, Nginx, Caddy, Cloudflare Pages & Workers, Linux (Kali/Wayland)
 - **Testing & Tooling:** `cargo test`, `mypy --strict`, `manage.py test`, Git, Neovim
 
