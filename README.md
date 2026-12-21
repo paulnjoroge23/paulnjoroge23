@@ -36,5 +36,3 @@
 ### Status
 
 Open to **Backend Software Engineering internships** and **freelance web/systems projects**. If you're building something interesting, reach out via email or LinkedIn.
-```[cite: p13n-ltm]
----
