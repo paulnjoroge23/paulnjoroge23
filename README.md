@@ -14,6 +14,8 @@
 - **Testing & Tooling:** `cargo test`, `mypy --strict`, `manage.py test`, Git, Neovim
 
 ---
+### Currently learning
+- **Languages:**JavaScript
 
 ### Selected Projects
 
