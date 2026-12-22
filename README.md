@@ -15,7 +15,7 @@
 
 ---
 ### Currently learning
-- **Languages:**JavaScript
+- **Languages:** JavaScript
 
 ### Selected Projects
 
